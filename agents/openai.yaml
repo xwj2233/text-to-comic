@@ -1,0 +1,4 @@
+interface:
+  display_name: "Text To Comic Pages"
+  short_description: "Plan chapter-to-manga pages with references"
+  default_prompt: "Use $text-to-comic-pages to turn my novel chapter, roleMessage character references, and EPUB illustrations into manga storyboards, lettering plans, colorization plans, and consistent page prompts."

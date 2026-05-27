@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local generated comic outputs can become large.
+comic/
+comicOutput/
+*.tmp
+*.log

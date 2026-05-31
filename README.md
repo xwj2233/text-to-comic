@@ -170,7 +170,9 @@ For image-generation tasks, prepare the storyboard and lettering plan first, the
 - Do not replace stable character anchors with a single chapter illustration unless the user says that illustration is the new canon design.
 - Keep each recurring character's core appearance, costume, palette, accessories, silhouette, and signature props stable.
 - Keep dialogue in the manga when source text contains dialogue. Do not create silent image-only pages unless explicitly requested.
-- If the image model cannot render text reliably, request clean blank balloons and provide an external lettering script.
+- Generate short readable simplified Chinese, Japanese, or requested-language text directly inside balloons and caption boxes when the user asks for generated comic pages with text.
+- Do not leave empty balloons or rely on post-lettering unless the user explicitly asks for a separate lettering pass.
+- Keep on-page text short, usually one compact sentence or phrase per balloon/caption.
 
 ## Reference Files
 
